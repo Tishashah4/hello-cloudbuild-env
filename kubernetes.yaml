@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
       - name: hello-cloudbuild
-        image: europe-west4-docker.pkg.dev/qwiklabs-gcp-03-58db03acaecc/my-repository/hello-cloudbuild:e26dff3
+        image: us-east1-docker.pkg.dev/qwiklabs-gcp-01-7952d43633d8/my-repository/hello-cloudbuild:52149c5
         ports:
         - containerPort: 8080
 ---
